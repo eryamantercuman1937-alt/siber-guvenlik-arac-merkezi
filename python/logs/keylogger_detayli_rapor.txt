@@ -1,0 +1,39 @@
+==============================================================
+  KEYLOGGER TESPIT ARACI - DETAYLI ANALİZ & KAPSAM RAPORU
+  Tarih : 2026-12-24 19:39:00
+  Mimari: Offline-First (Yerel Veri & Log Kaydı)
+==============================================================
+
+1. KAPSAM & ANALİZ YÖNTEMİ ('NEREYE BAKIYOR?')
+--------------------------------------------------------------
+■ Keylogger Tespit Aracı [%100 Çevrimdışı]
+  Dosya          : keylogger_uygulama.py
+  Nereye Bakıyor : Çalışan süreçler (RAM / PID), şüpheli arka plan işlemleri, Windows Başlangıç (Startup / Registry) kayıtları.
+  Nasıl Çalışır  : Sistemdeki aktif süreçleri ve başlangıç girdilerini yerel imza/davranış kurallarıyla karşılaştırır, internet bağlantısı gerektirmez.
+  Ürettiği Çıktı : Şüpheli süreç adı, PID, risk durumu ve tarih-saat.
+
+2. GEÇMİŞ ANALİZ KAYITLARI (logs/)
+--------------------------------------------------------------
+[2026-12-24 19:38:57] (keylogger)
+  Hedef : Sistem Süreçleri (RAM/PID)
+  Sonuç : Temiz (Şüpheli süreç bulunamadı)
+
+[2026-12-24 19:32:05] (keylogger)
+  Hedef : Sistem Süreçleri (RAM/PID)
+  Sonuç : Temiz (Şüpheli süreç bulunamadı)
+
+[2026-12-24 19:31:48] (keylogger)
+  Hedef : Sistem Süreçleri (RAM/PID)
+  Sonuç : Temiz (Şüpheli süreç bulunamadı)
+
+[2026-12-24 19:31:44] (keylogger)
+  Hedef : Sistem Süreçleri (RAM/PID)
+  Sonuç : Temiz (Şüpheli süreç bulunamadı)
+
+[2026-12-24 19:31:43] (keylogger)
+  Hedef : Sistem Süreçleri (RAM/PID)
+  Sonuç : Temiz (Şüpheli süreç bulunamadı)
+
+[2026-12-24 19:31:41] (keylogger)
+  Hedef : Sistem Süreçleri (RAM/PID)
+  Sonuç : Temiz (Şüpheli süreç bulunamadı)

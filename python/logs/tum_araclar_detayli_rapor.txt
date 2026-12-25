@@ -1,0 +1,88 @@
+==============================================================
+  SİBER GÜVENLİK ARAÇ MERKEZİ - TÜM ARAÇLAR DETAYLI RAPORU
+  Tarih : 2026-12-24 18:45:10
+  Mimari: Offline-First (Yerel Veri & Log Kaydı)
+==============================================================
+
+1. KAPSAM & ANALİZ YÖNTEMİ ('NEREYE BAKIYOR?')
+--------------------------------------------------------------
+■ Keylogger Tespit Aracı [%100 Çevrimdışı]
+  Dosya          : keylogger_uygulama.py
+  Nereye Bakıyor : Çalışan süreçler (RAM / PID), şüpheli arka plan işlemleri, Windows Başlangıç (Startup / Registry) kayıtları.
+  Nasıl Çalışır  : Sistemdeki aktif süreçleri ve başlangıç girdilerini yerel imza/davranış kurallarıyla karşılaştırır, internet bağlantısı gerektirmez.
+  Ürettiği Çıktı : Şüpheli süreç adı, PID, risk durumu ve tarih-saat.
+
+■ Ağ / Port Tarayıcı [%100 Çevrimdışı (LAN)]
+  Dosya          : port_tarayici_uygulama.py
+  Nereye Bakıyor : 127.0.0.1 (localhost), yerel ağ (192.168.x.x) ve belirlenen TCP port aralıkları (ör. 1–1024).
+  Nasıl Çalışır  : Socket bağlantıları ile belirtilen portların açık/kapalı durumunu yerel ağ üzerinde kontrol eder.
+  Ürettiği Çıktı : Hedef IP, açık port numaraları, servis adları ve tarih-saat.
+
+■ Parola Gücü Denetleyici [Kısmi İnternet]
+  Dosya          : parola_analiz_uygulama.py
+  Nereye Bakıyor : Yerel parola kuralları (uzunluk, karakter çeşitliliği, entropi) ve yerel yaygın parola listesi (.txt).
+  Nasıl Çalışır  : Temel güç analizi tamamen çevrimdışı yapılır. İnternet yalnızca isteğe bağlı sızıntı (breach) kontrolünde kullanılır.
+  Ürettiği Çıktı : Güç skoru, uzunluk, uyarılar (parolanın kendisi ASLA kaydedilmez).
+
+■ Dosya Bütünlük İzleyici (FIM) [%100 Çevrimdışı]
+  Dosya          : dosya_butunlugu_uygulama.py
+  Nereye Bakıyor : Kullanıcının seçtiği hedef klasör ve alt dosyalar; SHA-256 hash değeri, dosya boyutu ve son değişim tarihi.
+  Nasıl Çalışır  : Dosyaların önceki SHA-256 özetleriyle yeni özetlerini karşılaştırarak izinsiz değişiklik, silme veya eklemeyi yakalar.
+  Ürettiği Çıktı : Taranan klasör, değişen/eklenen/silinen dosya yolları ve tarih-saat.
+
+■ Web Başlık Analizcisi [Kısmi İnternet]
+  Dosya          : web_guvenlik_uygulama.py
+  Nereye Bakıyor : Localhost/yerel sunucu veya girilen URL HTTP Response Header'ları (CSP, HSTS, X-Frame-Options) ya da yerel .txt çıktı.
+  Nasıl Çalışır  : Çevrimdışı modda yapıştırılan/yüklenen başlık metnini analiz eder; internet varsa canlı yanıt başlıklarını çeker.
+  Ürettiği Çıktı : Hedef URL/dosya, eksik güvenlik başlıkları ve öneriler.
+
+2. GEÇMİŞ ANALİZ KAYITLARI (logs/)
+--------------------------------------------------------------
+[2026-12-21 20:57:21] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:57:06] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:57:06] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:57:05] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:57:00] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:57:00] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:56:59] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:56:59] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:56:59] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:56:58] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:56:58] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:56:47] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+

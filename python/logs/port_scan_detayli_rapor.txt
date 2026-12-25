@@ -1,0 +1,64 @@
+==============================================================
+  AĞ / PORT TARAYICI - DETAYLI ANALİZ & KAPSAM RAPORU
+  Tarih : 2026-12-24 18:44:58
+  Mimari: Offline-First (Yerel Veri & Log Kaydı)
+==============================================================
+
+1. KAPSAM & ANALİZ YÖNTEMİ ('NEREYE BAKIYOR?')
+--------------------------------------------------------------
+■ Ağ / Port Tarayıcı [%100 Çevrimdışı (LAN)]
+  Dosya          : port_tarayici_uygulama.py
+  Nereye Bakıyor : 127.0.0.1 (localhost), yerel ağ (192.168.x.x) ve belirlenen TCP port aralıkları (ör. 1–1024).
+  Nasıl Çalışır  : Socket bağlantıları ile belirtilen portların açık/kapalı durumunu yerel ağ üzerinde kontrol eder.
+  Ürettiği Çıktı : Hedef IP, açık port numaraları, servis adları ve tarih-saat.
+
+2. GEÇMİŞ ANALİZ KAYITLARI (logs/)
+--------------------------------------------------------------
+[2026-12-21 20:57:21] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:57:06] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:57:06] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:57:05] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:57:00] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:57:00] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:56:59] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:56:59] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:56:59] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:56:58] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:56:58] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
+[2026-12-21 20:56:47] (port_scan)
+  Hedef : 127.0.0.1
+  Sonuç : Offline tarama tamamlandı (Açık port: yok)
+
